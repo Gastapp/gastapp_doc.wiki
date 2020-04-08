@@ -4,8 +4,8 @@
 	
 
 ## Nuestro objetivo
-	Gastapp tiene como objetivo principal brindar una plataforma en la cual un usuario pueda
-	administrar sus finanzas.
+### Gastapp tiene como objetivo principal brindar una plataforma en la cual un usuario pueda
+### administrar sus finanzas.
 
 ## Circuito general
 	
