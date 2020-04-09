@@ -6,6 +6,9 @@ Los malos habitos financieros son algo muy comun en los tiempos que corren. Gast
 ## Nuestro objetivo
 Gastapp tiene como objetivo principal brindar una plataforma en la cual un usuario pueda administrar sus finanzas.
 
+## Seguimiento y gestion del proyecto
+(Ir a trello)[https://trello.com/b/2ltfklxv/gastapp]
+
 ## Stack tecnologico
 * Python + Flask
 * MongoDB
