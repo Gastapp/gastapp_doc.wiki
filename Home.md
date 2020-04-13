@@ -10,6 +10,11 @@ Los malos habitos financieros son algo muy comun en los tiempos que corren. Gast
 ## Nuestro objetivo
 Gastapp tiene como objetivo principal brindar una plataforma en la cual un usuario pueda administrar sus finanzas.
 
+## Repositorios
+* [Frontend](https://github.com/TTIP-UNQ-Team6/gastapp_front)
+* [Backend](https://github.com/TTIP-UNQ-Team6/gastapp_back)
+* [Documentacion](https://github.com/TTIP-UNQ-Team6/gastapp_doc)
+
 ## Seguimiento y gestion del proyecto
 [Ir a trello](https://trello.com/b/2ltfklxv/gastapp)
 
