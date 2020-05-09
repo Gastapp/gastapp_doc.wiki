@@ -1,7 +1,7 @@
 # Nuevas funcionalidades
 
 * Agregar un gasto
-## El usuario puede registrar un gasto, con la posibilidad de elegir una categoria para el mismo, la fecha, un monto y agregar una descripcion.
+### El usuario puede registrar un gasto, con la posibilidad de elegir una categoria para el mismo, la fecha, un monto y agregar una descripcion.
 
 * Ver ultimos gastos
 
