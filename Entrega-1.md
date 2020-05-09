@@ -8,4 +8,4 @@
 
 # Caso de uso:
 
-![](https://https://github.com/TTIP-UNQ-Team6/gastapp_doc/blob/master/images/cdu-primerentrega.jpg)
+![](https://raw.githubusercontent.com/TTIP-UNQ-Team6/gastapp_doc/master/images/cdu-primerentrega.jpg)
