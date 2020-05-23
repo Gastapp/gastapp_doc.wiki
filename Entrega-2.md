@@ -1,5 +1,11 @@
 # Nuevas funcionalidades
 
+* Registrarse
+  * El usuario puede crear una cuenta nueva ingresando sus datos. Una vez registrado, inicia sesión de forma automática.
+
+* Iniciar sesión 
+  * El usuario puede iniciar sesión con sus datos para acceder a su cuenta.
+
 * Agregar un ingreso
   * El usuario puede registrar un ingreso, con la posibilidad de elegir una categoría para el mismo, la fecha, un monto y 
     agregar una descripción.
